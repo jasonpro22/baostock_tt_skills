@@ -3,7 +3,7 @@
   "description": "BaoStock 金融数据 API 技能 - A股历史K线、财务数据、宏观经济数据获取",
   "metadata": {
     "version": "1.0.0",
-    "author": "虾能力",
+    "author": "JacksonLiang",
     "tags": ["金融", "A股", "K线", "财报", "量化"],
     "requires": {
       "bins": ["node", "npm"],
